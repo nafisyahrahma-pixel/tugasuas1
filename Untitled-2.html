@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Daftar Mahasiswa Berprestasi</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 30px;
+            background: #fdf7f7;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: rgb(244, 236, 236);
+        }
+
+        caption {
+            font-size: 20px;
+            font-weight: bold;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+
+        th, td {
+            border: 1px solid #121111;
+            padding: 8px;
+            text-align: center;
+        }
+
+        thead {
+            background-color: #ebd4e1;
+            color: white;
+        }
+
+        tfoot {
+            background-color: hsl(324, 70%, 91%);
+            font-weight: bold;
+        }
+
+        /* Baris ganjil */
+        tbody tr:nth-child(odd) {
+            background-color: #d4c5c5;
+        }
+
+        /* Baris genap */
+        tbody tr:nth-child(even) {
+            background-color: #d4c5c5;
+        }
+
+        /* Efek hover */
+        tbody tr:hover {
+            background-color: #eef0f45d;
+            transition: 0.3s;
+        }
+    </style>
+</head>
+<body>
+
+<table>
+    <caption>Daftar Mahasiswa Berprestasi Universitas Bengkulu 2025</caption>
+    
+    <thead>
+        <tr>
+            <th scope="col">No</th>
+            <th scope="col">Nama Mahasiswa</th>
+            <th scope="col">Program Studi</th>
+            <th scope="col">IPK</th>
+            <th scope="col">Prestasi</th>
+            <th scope="col">Tahun</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <th scope="row">1</th>
+            <td>Andi Pratama</td>
+            <td rowspan="2">Informatika</td>
+            <td>3.86</td>
+            <td>Juara 1 Web Design</td>
+            <td>2025</td>
+        </tr>
+
+        <tr>
+            <th scope="row">2</th>
+            <td>Salsa Maharani</td>
+            <td>3.91</td>
+            <td>Juara 2 Hackathon Nasional</td>
+            <td>2024</td>
+        </tr>
+
+        <tr>
+            <th scope="row">3</th>
+            <td>Bagas Putra</td>
+            <td>Sistem Informasi</td>
+            <td>3.74</td>
+            <td>Finalis Lomba UI/UX</td>
+            <td>2025</td>
+        </tr>
+
+        <tr>
+            <th scope="row">4</th>
+            <td>Nadia Fitria</td>
+            <td>Teknik Komputer</td>
+            <td>3.65</td>
+            <td>Olimpiade Sains Provinsi</td>
+            <td>2024</td>
+        </tr>
+
+        <tr>
+            <th scope="row">5</th>
+            <td>Rizky Hidayat</td>
+            <td>Informatika</td>
+            <td>3.88</td>
+            <td>Lomba Robotik</td>
+            <td>2025</td>
+        </tr>
+    </tbody>
+
+    <tfoot>
+        <tr>
+            <td colspan="6">Total Mahasiswa: 5</td>
+        </tr>
+    </tfoot>
+
+</table>
+
+</body>
+</html>
